@@ -1,0 +1,32 @@
+{
+  "001": {
+    "n_participants": 9,
+    "mean_difference": -0.20240708235137556,
+    "median_difference": -0.2057682083997875,
+    "win_fraction": 0.0,
+    "bootstrap_ci": [
+      -0.22860950110773665,
+      -0.16983605166744412
+    ],
+    "paired_t_ci": [
+      -0.23965143463422212,
+      -0.165162730068529
+    ],
+    "classical_wins": 9
+  },
+  "004": {
+    "n_participants": 9,
+    "mean_difference": -0.18976155263992434,
+    "median_difference": -0.2066181717742026,
+    "win_fraction": 0.0,
+    "bootstrap_ci": [
+      -0.24531318175995256,
+      -0.13703182952226015
+    ],
+    "paired_t_ci": [
+      -0.25815837972954114,
+      -0.12136472555030754
+    ],
+    "classical_wins": 9
+  }
+}

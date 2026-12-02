@@ -1,0 +1,13 @@
+{
+  "seconds": 1.9267215419968124,
+  "source_explained_variance": 0.697630677240676,
+  "alignment_class": "pyriemann.transfer.TLCenter",
+  "alignment_module_sha256": "945ea0aa34c81afeaca4240ed456d7e6e6a25520616af969f04c4bb1d55cf9a4",
+  "cache_files": {
+    "1.npz": "535b41f2adc8a176361fad3231c2ac16bd5dab31ec05845d142621158cf6194c",
+    "2.npz": "e691a1f281990ddb47b08356c1f54235eb0cedd3bd53fea9ff3296712ecc7cae",
+    "3.npz": "60d7738fd2f5837fe0c536fd705c180a5b2e07d7072aa7afdef301cbc616ef15",
+    "4.npz": "10448301c7eb95c813093a225a7b7e37bb5d130912e0e658e351b5f8df8c1b9d",
+    "5.npz": "ef471b8ddba070ef3614a5eb26b8aa03697e20a628bed09577dc54712424fed0"
+  }
+}

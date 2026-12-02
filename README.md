@@ -4,9 +4,11 @@
 
 A publicly source-available, hypothesis-driven research program and executable benchmark for chronological, within-person left-versus-right motor imagery adaptation. Licensed under PolyForm Noncommercial 1.0.0. A quantum advantage is an outcome to test, not an assumption.
 
-## Current status
+## Real EEG development results
 
-The repository contains working exact statevector and finite-shot simulations, source-anchored adaptation, classical controls, chronological evaluation, participant-level statistics, leakage tests, and a literature-based research protocol. Synthetic runs verify software behavior only. **No real-EEG performance result, hardware experiment, or quantum advantage is claimed.** The MOABB export path requires installation and an audit against actual downloaded files before scientific use. Hyperparameters in `configs/development.json` are provisional, not selected by an EEG experiment.
+The adaptive projected circuit trailed the participant-disjoint classical comparator by 0.1903 normalized calibration AUC on IV-2a and 0.1892 on IV-2b. The benchmark completed all nine participants in each dataset and 45 chronological transitions. Classical won every participant-level comparison. [Full results, figures, audit and reproduction command](study/README.md)
+
+The original study design and implementation references follow.
 
 - [Research program and decision criteria](docs/research_program.md)
 - [Prior art and source audit](docs/prior_art.md)

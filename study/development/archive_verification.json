@@ -1,0 +1,5234 @@
+[
+ {
+  "ds": "001",
+  "sub": 1,
+  "s": 2,
+  "archive_sha256": "d20fbc8223efe93baa9c7d71efee53349856b35859e51b6acf56e1d965199715",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 45,
+  "different_vectors_fresh_used": [],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 1,
+  "s": 2,
+  "archive_sha256": "158bcf634cb71b690e69ab8362971f9c5f0e25f5f42696bae6c190eef165bc23",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 1,
+  "s": 3,
+  "archive_sha256": "158bcf634cb71b690e69ab8362971f9c5f0e25f5f42696bae6c190eef165bc23",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 1,
+  "s": 4,
+  "archive_sha256": "158bcf634cb71b690e69ab8362971f9c5f0e25f5f42696bae6c190eef165bc23",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 1,
+  "s": 5,
+  "archive_sha256": "158bcf634cb71b690e69ab8362971f9c5f0e25f5f42696bae6c190eef165bc23",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "001",
+  "sub": 2,
+  "s": 2,
+  "archive_sha256": "90c28b4f31a48560f425a3d937a3c7d095950abc50772e8f50bc917457901371",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 22,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 2,
+  "s": 2,
+  "archive_sha256": "a17347682cffd2954eedc912d0c89c8d55fd478dc198469c516e4a6747be7dfc",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 2,
+  "s": 3,
+  "archive_sha256": "a17347682cffd2954eedc912d0c89c8d55fd478dc198469c516e4a6747be7dfc",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 2,
+  "s": 4,
+  "archive_sha256": "a17347682cffd2954eedc912d0c89c8d55fd478dc198469c516e4a6747be7dfc",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 2,
+  "s": 5,
+  "archive_sha256": "a17347682cffd2954eedc912d0c89c8d55fd478dc198469c516e4a6747be7dfc",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "001",
+  "sub": 3,
+  "s": 2,
+  "archive_sha256": "9afee69b3c1f416938b7a9f41c66b88db8e3ab691d8ae52c6d93d2504bd55f42",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 3,
+  "s": 2,
+  "archive_sha256": "a7eb2a75c462760956b5b2c2f369d5c2a04572ce3e564a86d060a76ea0a632b9",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 3,
+  "s": 3,
+  "archive_sha256": "a7eb2a75c462760956b5b2c2f369d5c2a04572ce3e564a86d060a76ea0a632b9",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 3,
+  "s": 4,
+  "archive_sha256": "a7eb2a75c462760956b5b2c2f369d5c2a04572ce3e564a86d060a76ea0a632b9",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 3,
+  "s": 5,
+  "archive_sha256": "a7eb2a75c462760956b5b2c2f369d5c2a04572ce3e564a86d060a76ea0a632b9",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "001",
+  "sub": 4,
+  "s": 2,
+  "archive_sha256": "f33a3b9a38e284a1c9284bcf1dfa2be75f5a9934a1321d5e63339ec278896f00",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 45,
+  "different_vectors_fresh_used": [],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 4,
+  "s": 2,
+  "archive_sha256": "27822795433774c3e8507d941e87d184144ceb998eaa40cae315aeae55e9339e",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 4,
+  "s": 3,
+  "archive_sha256": "27822795433774c3e8507d941e87d184144ceb998eaa40cae315aeae55e9339e",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 4,
+  "s": 4,
+  "archive_sha256": "27822795433774c3e8507d941e87d184144ceb998eaa40cae315aeae55e9339e",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 4,
+  "s": 5,
+  "archive_sha256": "27822795433774c3e8507d941e87d184144ceb998eaa40cae315aeae55e9339e",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "001",
+  "sub": 5,
+  "s": 2,
+  "archive_sha256": "abe8282651454aede4ef2ad0705b52f833669bb0c8110ade8c9350eb37012b04",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 22,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 5,
+  "s": 2,
+  "archive_sha256": "5d7b136b9bcc25d697409f64de1b85e37e861a16f9f6409abf7e03b0c09ed2b8",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 5,
+  "s": 3,
+  "archive_sha256": "5d7b136b9bcc25d697409f64de1b85e37e861a16f9f6409abf7e03b0c09ed2b8",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 19,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "rbf_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 5,
+  "s": 4,
+  "archive_sha256": "5d7b136b9bcc25d697409f64de1b85e37e861a16f9f6409abf7e03b0c09ed2b8",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 5,
+  "s": 5,
+  "archive_sha256": "5d7b136b9bcc25d697409f64de1b85e37e861a16f9f6409abf7e03b0c09ed2b8",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "001",
+  "sub": 6,
+  "s": 2,
+  "archive_sha256": "407cd49a4b4f423bcc0b104c06496e537e227f43fdaab90a8be7de673c36854d",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 29,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "rbf_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 6,
+  "s": 2,
+  "archive_sha256": "c2a92a15b76ad08d440b49c6511ba992097d5d9b419e0862b8a8e7a33e5e2859",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 6,
+  "s": 3,
+  "archive_sha256": "c2a92a15b76ad08d440b49c6511ba992097d5d9b419e0862b8a8e7a33e5e2859",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 6,
+  "s": 4,
+  "archive_sha256": "c2a92a15b76ad08d440b49c6511ba992097d5d9b419e0862b8a8e7a33e5e2859",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 6,
+  "s": 5,
+  "archive_sha256": "c2a92a15b76ad08d440b49c6511ba992097d5d9b419e0862b8a8e7a33e5e2859",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "001",
+  "sub": 7,
+  "s": 2,
+  "archive_sha256": "fc7aca8d216e184db9bfb8dc267edf125fb652ae2b3f69333166e39b11e980f0",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 22,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 7,
+  "s": 2,
+  "archive_sha256": "0a7d0c39ac52a963384cca58e3168fbe954d368f79d09846a1ccaa2036cba0da",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 7,
+  "s": 3,
+  "archive_sha256": "0a7d0c39ac52a963384cca58e3168fbe954d368f79d09846a1ccaa2036cba0da",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 7,
+  "s": 4,
+  "archive_sha256": "0a7d0c39ac52a963384cca58e3168fbe954d368f79d09846a1ccaa2036cba0da",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 7,
+  "s": 5,
+  "archive_sha256": "0a7d0c39ac52a963384cca58e3168fbe954d368f79d09846a1ccaa2036cba0da",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "001",
+  "sub": 8,
+  "s": 2,
+  "archive_sha256": "dbee436f22e14c881931aa43c8db1aadb22d8edebe6aa7e4c78f3c3f6e74a058",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 8,
+  "s": 2,
+  "archive_sha256": "94ecb7e8e11d1abb5298844afe9c32bea31d5fba96cc0558fe47fe8253055ecf",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 8,
+  "s": 3,
+  "archive_sha256": "94ecb7e8e11d1abb5298844afe9c32bea31d5fba96cc0558fe47fe8253055ecf",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 8,
+  "s": 4,
+  "archive_sha256": "94ecb7e8e11d1abb5298844afe9c32bea31d5fba96cc0558fe47fe8253055ecf",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 8,
+  "s": 5,
+  "archive_sha256": "94ecb7e8e11d1abb5298844afe9c32bea31d5fba96cc0558fe47fe8253055ecf",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "001",
+  "sub": 9,
+  "s": 2,
+  "archive_sha256": "2a2a88053c37d8f0b846dc08f94b98b332347a051aa888e89109aba7d6264619",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 9,
+  "s": 2,
+  "archive_sha256": "dd2c8381648ad4da79d3e29f21df27f2d83d4352b284eb3d7ad0ed89c31161fc",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 9,
+  "s": 3,
+  "archive_sha256": "dd2c8381648ad4da79d3e29f21df27f2d83d4352b284eb3d7ad0ed89c31161fc",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 9,
+  "s": 4,
+  "archive_sha256": "dd2c8381648ad4da79d3e29f21df27f2d83d4352b284eb3d7ad0ed89c31161fc",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ },
+ {
+  "ds": "004",
+  "sub": 9,
+  "s": 5,
+  "archive_sha256": "dd2c8381648ad4da79d3e29f21df27f2d83d4352b284eb3d7ad0ed89c31161fc",
+  "verified_prior_budget_scores": 100,
+  "reused_identical_vectors": 20,
+  "different_vectors_fresh_used": [
+   [
+    "projected_subset",
+    0
+   ],
+   [
+    "projected_subset",
+    4
+   ],
+   [
+    "projected_subset",
+    8
+   ],
+   [
+    "projected_subset",
+    16
+   ],
+   [
+    "projected_subset",
+    32
+   ],
+   [
+    "projected_classifier",
+    0
+   ],
+   [
+    "projected_classifier",
+    4
+   ],
+   [
+    "projected_classifier",
+    8
+   ],
+   [
+    "projected_classifier",
+    16
+   ],
+   [
+    "projected_classifier",
+    32
+   ],
+   [
+    "projected_frozen",
+    0
+   ],
+   [
+    "projected_frozen",
+    4
+   ],
+   [
+    "projected_frozen",
+    8
+   ],
+   [
+    "projected_frozen",
+    16
+   ],
+   [
+    "projected_frozen",
+    32
+   ],
+   [
+    "unentangled_subset",
+    0
+   ],
+   [
+    "unentangled_subset",
+    4
+   ],
+   [
+    "unentangled_subset",
+    8
+   ],
+   [
+    "unentangled_subset",
+    16
+   ],
+   [
+    "unentangled_subset",
+    32
+   ],
+   [
+    "product_subset",
+    0
+   ],
+   [
+    "product_subset",
+    4
+   ],
+   [
+    "product_subset",
+    8
+   ],
+   [
+    "product_subset",
+    16
+   ],
+   [
+    "product_subset",
+    32
+   ]
+  ],
+  "original_environment": {
+   "python": "3.8.10",
+   "platform": "macOS-26.4-arm64-arm-64bit",
+   "packages": {
+    "numpy": "1.24.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.3.2",
+    "torch": "2.4.1"
+   },
+   "git_commit": "898af24d774b9aafd5642c3008bfc9f238256b78",
+   "git_dirty": false
+  }
+ }
+]
