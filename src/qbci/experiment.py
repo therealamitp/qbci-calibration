@@ -38,19 +38,29 @@ DEFAULT_METHODS = (
     "csp_lda", "fbcsp_lda")
 
 
-def run_pair(source, target, config=None, methods=DEFAULT_METHODS):
-    config = config or ExperimentConfig()
+def prepare_pair(source, target, dimensions):
+    """Cache per-trial covariances and a source-fitted basis for repeated seeds."""
     validate_pair(source, target)
-    plans = prefix_plans(len(target.labels))
     # Per-trial operations are stateless, so it is safe to cache covariances.
     # No aggregate of target data is used here or by SourceFeatures.fit.
     t0 = time.perf_counter()
     cs = covariance_epochs(source.epochs, source.sfreq)
     ct = covariance_epochs(target.epochs, target.sfreq)
-    basis = SourceFeatures(config.dimensions).fit(cs)
+    basis = SourceFeatures(dimensions).fit(cs)
     xs, xt = basis.transform(cs), basis.transform(ct)
     fs, ft = basis.transform_full(cs), basis.transform_full(ct)
-    preprocessing_seconds = time.perf_counter()-t0
+    return source, target, dimensions, cs, ct, basis, xs, xt, fs, ft, time.perf_counter()-t0
+
+
+def run_pair(source, target, config=None, methods=DEFAULT_METHODS, prepared=None):
+    config = config or ExperimentConfig()
+    validate_pair(source, target)
+    plans = prefix_plans(len(target.labels))
+    if prepared is None:
+        prepared = prepare_pair(source, target, config.dimensions)
+    if prepared[0] is not source or prepared[1] is not target or prepared[2] != config.dimensions:
+        raise ValueError("Prepared features belong to a different session pair or dimension")
+    cs, ct, basis, xs, xt, fs, ft, preprocessing_seconds = prepared[3:]
     source_models, rows, predictions, resources = {}, [], [], []
     for method in methods:
         source_start = time.perf_counter()

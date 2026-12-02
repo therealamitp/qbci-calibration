@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "datasets": {
+    "001": [
+      2
+    ],
+    "004": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "budgets": [
+    0,
+    4,
+    8,
+    16,
+    32
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "primary": "projected_subset",
+  "classical": [
+    "rbf_subset",
+    "riemann_alignment",
+    "tangent_classifier",
+    "zanini_center",
+    "fbcsp_lda",
+    "product_subset"
+  ],
+  "controls": [
+    "projected_frozen",
+    "projected_classifier",
+    "unentangled_subset",
+    "product_subset",
+    "rbf_subset"
+  ],
+  "kernel": {
+    "methods": [
+      "projected_subset",
+      "projected_classifier",
+      "projected_frozen",
+      "rbf_subset",
+      "unentangled_subset",
+      "product_subset"
+    ],
+    "gamma_multiplier": [
+      1,
+      0.35
+    ],
+    "target_mass": [
+      0.5,
+      0.25,
+      0.75
+    ],
+    "C": [
+      1,
+      4
+    ],
+    "source_steps": 25,
+    "target_steps": 15,
+    "anchor": 0.1,
+    "replay": 32
+  },
+  "full_tangent": {
+    "methods": [
+      "riemann_alignment",
+      "tangent_classifier",
+      "zanini_center"
+    ],
+    "gamma_multiplier": [
+      1,
+      0.35
+    ],
+    "target_mass": [
+      0.5,
+      0.25,
+      0.75
+    ],
+    "C": [
+      1,
+      4
+    ],
+    "alignment_prior_trials": [
+      8,
+      2
+    ]
+  },
+  "fbcsp": {
+    "pairs": [
+      1,
+      2
+    ],
+    "shrinkage": [
+      0.1,
+      0.4
+    ],
+    "target_mass": [
+      0.5,
+      0.25,
+      0.75
+    ],
+    "bands": [
+      [
+        8,
+        12
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        16,
+        20
+      ],
+      [
+        20,
+        24
+      ],
+      [
+        24,
+        30
+      ]
+    ]
+  },
+  "selection": "Within each dataset, rank candidates by mean AUC on all other participants, equally weighting participants after seeds and sessions. Resolve exact ties in listed method and grid order. Compare seeds on identical source/target data. Omit redundant target mass for frozen and duplicate pair count for 3-channel FBCSP.",
+  "attainment": "Primary counts per returning session from seed-mean curves; also counts from participant-mean curves. Record >32. Savings = classical minus quantum budget among joint attainers.",
+  "interval": "Primary two-sided paired t (8 df); 10000 participant-bootstrap resamples, seed 0.",
+  "gate": "Escalate only for positive quantum means in both cohorts against full-feature and matched-input controls with favorable attainment. Report interval versus zero and +0.03.",
+  "failure": "Retry one transient error with identical settings; unresolved fit or incomplete coverage stops paired selection. Keep all one-class prefixes with prescribed replay. Include every finite complete native task epoch; record actual counts."
+}
